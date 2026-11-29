@@ -1,2 +1,2 @@
-episodes/s1e4/сценарий.txt
-Нартер_Квас_Гений_серия4_финал
+episodes/test_cow/сценарий.txt
+korova_luzhayka
