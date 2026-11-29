@@ -1,2 +1,2 @@
-episodes/test_cow/сценарий.txt
-korova_luzhayka
+episodes/magnitoshahtinsk/сценарий.txt
+magnitoshahtinsk
