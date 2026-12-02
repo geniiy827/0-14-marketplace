@@ -1,0 +1,162 @@
+{
+  "source": "https://www.vpngate.net/api/iphone/",
+  "snapshotDate": "2026-12-02",
+  "country": "JP",
+  "warning": "Snapshot only; endpoints and performance change. Reachability from the user's ISP is not verified.",
+  "servers": [
+    {
+      "host": "public-vpn-48",
+      "ip": "219.100.37.12",
+      "pingMs": 8,
+      "reportedMbps": 230.9,
+      "sessions": 118,
+      "uptimeDays": 35,
+      "label": "Best candidate",
+      "protocols": [
+        "SoftEther TCP 443",
+        "SoftEther UDP",
+        "OpenVPN TCP 443",
+        "MS-SSTP"
+      ]
+    },
+    {
+      "host": "public-vpn-72",
+      "ip": "219.100.37.22",
+      "pingMs": 19,
+      "reportedMbps": 233.1,
+      "sessions": 156,
+      "uptimeDays": 35,
+      "label": "Fast candidate",
+      "protocols": [
+        "SoftEther TCP 443",
+        "SoftEther UDP",
+        "OpenVPN TCP 443",
+        "MS-SSTP"
+      ]
+    },
+    {
+      "host": "public-vpn-82",
+      "ip": "219.100.37.54",
+      "pingMs": 21,
+      "reportedMbps": 267.89,
+      "sessions": 87,
+      "uptimeDays": 35,
+      "label": "Fast candidate",
+      "protocols": [
+        "SoftEther TCP 443",
+        "SoftEther UDP",
+        "OpenVPN TCP 443",
+        "MS-SSTP"
+      ]
+    },
+    {
+      "host": "public-vpn-201",
+      "ip": "219.100.37.212",
+      "pingMs": 14,
+      "reportedMbps": 267.73,
+      "sessions": 108,
+      "uptimeDays": 35,
+      "label": "Best candidate",
+      "protocols": [
+        "SoftEther TCP 443",
+        "SoftEther UDP",
+        "OpenVPN TCP 443",
+        "OpenVPN UDP 1195",
+        "MS-SSTP"
+      ]
+    },
+    {
+      "host": "public-vpn-137",
+      "ip": "219.100.37.116",
+      "pingMs": 10,
+      "reportedMbps": 398.24,
+      "sessions": 238,
+      "uptimeDays": 35,
+      "label": "Best candidate — highest reported speed",
+      "protocols": [
+        "SoftEther TCP 443",
+        "SoftEther UDP",
+        "OpenVPN TCP 443",
+        "OpenVPN UDP 1195",
+        "MS-SSTP"
+      ]
+    },
+    {
+      "host": "public-vpn-195",
+      "ip": "219.100.37.195",
+      "pingMs": 14,
+      "reportedMbps": 288.58,
+      "sessions": 103,
+      "uptimeDays": 35,
+      "label": "Best candidate",
+      "protocols": [
+        "SoftEther TCP 443",
+        "SoftEther UDP",
+        "OpenVPN TCP 443",
+        "MS-SSTP"
+      ]
+    },
+    {
+      "host": "public-vpn-230",
+      "ip": "219.100.37.202",
+      "pingMs": 13,
+      "reportedMbps": 253.18,
+      "sessions": 41,
+      "uptimeDays": 35,
+      "label": "Fast candidate",
+      "protocols": [
+        "SoftEther TCP 443",
+        "SoftEther UDP",
+        "OpenVPN TCP 443",
+        "MS-SSTP"
+      ]
+    },
+    {
+      "host": "public-vpn-214",
+      "ip": "219.100.37.204",
+      "pingMs": 8,
+      "reportedMbps": 252.14,
+      "sessions": 73,
+      "uptimeDays": 35,
+      "label": "Best candidate — low reported ping",
+      "protocols": [
+        "SoftEther TCP 443",
+        "SoftEther UDP",
+        "OpenVPN TCP 443",
+        "MS-SSTP"
+      ]
+    },
+    {
+      "host": "public-vpn-152",
+      "ip": "219.100.37.96",
+      "pingMs": 10,
+      "reportedMbps": 227.33,
+      "sessions": 154,
+      "uptimeDays": 35,
+      "label": "Fast candidate",
+      "protocols": [
+        "SoftEther TCP 443",
+        "SoftEther UDP",
+        "OpenVPN TCP 443",
+        "OpenVPN UDP 1195",
+        "MS-SSTP"
+      ]
+    },
+    {
+      "host": "public-vpn-121",
+      "ip": "219.100.37.88",
+      "pingMs": 13,
+      "reportedMbps": 277.68,
+      "sessions": 73,
+      "uptimeDays": 35,
+      "label": "Fast candidate",
+      "protocols": [
+        "SoftEther TCP 443",
+        "SoftEther UDP",
+        "OpenVPN TCP 443",
+        "OpenVPN UDP 1195",
+        "MS-SSTP"
+      ]
+    }
+  ]
+}
