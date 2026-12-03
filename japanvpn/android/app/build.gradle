@@ -1,18 +1,8 @@
-plugins {
-    id "com.android.application"
-}
+plugins { id "com.android.application" }
 android {
     namespace "com.rcodestudio.japanvpn"
     compileSdk 34
-    defaultConfig {
-        applicationId "com.rcodestudio.japanvpn"
-        minSdk 23
-        targetSdk 34
-        versionCode 1
-        versionName "0.1-preview"
-    }
-    compileOptions {
-        sourceCompatibility JavaVersion.VERSION_17
-        targetCompatibility JavaVersion.VERSION_17
-    }
+    defaultConfig { applicationId "com.rcodestudio.japanvpn"; minSdk 23; targetSdk 34; versionCode 2; versionName "0.2-preview" }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
 }
+dependencies { implementation "androidx.core:core:1.13.1" }
